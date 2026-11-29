@@ -1,6 +1,6 @@
 # Poker Pal
 
-Join an online lobby and track the poker game you are playing with your friends! Who still uses real chips in the 21st century? Supports various betting options including All In and Call. 
+Join an online lobby and track the poker game you are playing with your friends! Who still uses real chips in the 21st century? Supports various betting options including All In and Call. Go win it all!
 
 Built with React.js and Socket.io. 
 
